@@ -1,0 +1,70 @@
+{
+  "version": "2.2.0",
+  "sourceCommit": "8bfe3b24c9434073881c06ba1bb6b1a85da04bbf",
+  "sourceRunId": "47875666784",
+  "sourceRunUrl": "https://github.com/Mike-CloudForest/the-novelist/actions/runs/47875666784",
+  "metadata": [
+    {
+      "name": "latest.yml",
+      "size": 353,
+      "sha256": "38843356481f974cc5afb08b5f058ddbec1c5973f279ad94a45ff48264b773e9"
+    },
+    {
+      "name": "release-notes.md",
+      "size": 1643,
+      "sha256": "17cc80aa3b0c58bfbd06e721ae213bab6fb99f21bf296064a0d278a7249a6b05"
+    },
+    {
+      "name": "The-Novelist-Setup-2.2.0.exe.blockmap",
+      "size": 180299,
+      "sha256": "797929a5d55d40d6ad773c21fd2f46ed15e5b582149fa0dd052464927085a673"
+    },
+    {
+      "name": "windows-release-validation.json",
+      "size": 2472,
+      "sha256": "5b629f30b3ad31ff3621594d53974413108501be8b42fbf5c623d276a222ee72"
+    }
+  ],
+  "installer": {
+    "name": "The-Novelist-Setup-2.2.0.exe",
+    "size": 171309555,
+    "sha256": "1a4cdc924201f54532b23aace11ba83c388370c69c367d851d3c474016d85a2d"
+  },
+  "parts": [
+    {
+      "name": "part-001.bin",
+      "size": 25165824,
+      "sha256": "1bb1f949b6c88724ca4bc63df4bab43580dbb12a3b1e25759f76a69deedd1ab3"
+    },
+    {
+      "name": "part-002.bin",
+      "size": 25165824,
+      "sha256": "fe2b7813050e8a187a7a85edaac31acb61142f67ec251132a1d20c2709ba7a6a"
+    },
+    {
+      "name": "part-003.bin",
+      "size": 25165824,
+      "sha256": "22ae3e68f128406d66ac00513219fdc4704246d027fe751c46ff86236593dba1"
+    },
+    {
+      "name": "part-004.bin",
+      "size": 25165824,
+      "sha256": "ffa7f5a4d22eab0d06bdcaa8dd3fafccf6ca80fd6f09dde5cd4f05ecfdfa6905"
+    },
+    {
+      "name": "part-005.bin",
+      "size": 25165824,
+      "sha256": "903efb5905c8ad14de6f08aed65c5eae5f7b9543a79bfe9c485cb8f2641f59ab"
+    },
+    {
+      "name": "part-006.bin",
+      "size": 25165824,
+      "sha256": "efbd75ce5c433abc9c4121dd7020afad04a4f0242a93c397a3e8a9c76c97e629"
+    },
+    {
+      "name": "part-007.bin",
+      "size": 20314611,
+      "sha256": "c23463159db83526a456f486d054d4ab2449adb1d859cc082ba05c0a96fcba93"
+    }
+  ]
+}

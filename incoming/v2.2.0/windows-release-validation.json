@@ -1,0 +1,72 @@
+{
+  "version": "2.2.0",
+  "sourceCommit": "8bfe3b24c9434073881c06ba1bb6b1a85da04bbf",
+  "windowsInstallerSmoke": {
+    "passed": true,
+    "version": "2.2.0",
+    "sourceCommit": "8bfe3b24c9434073881c06ba1bb6b1a85da04bbf",
+    "checkedAt": "2026-12-07T17:18:45.150Z",
+    "installer": "The Novelist-Setup-2.2.0.exe",
+    "installerSha256": "1a4cdc924201f54532b23aace11ba83c388370c69c367d851d3c474016d85a2d",
+    "payloadFilesVerified": 290,
+    "activation": {
+      "url": "file:///D:/a/_temp/novelist-installer-smoke-kTfAY9/installed/resources/app.asar/dist/index.html",
+      "title": "The Novelist",
+      "gateVisible": true,
+      "inputVisible": true,
+      "buttonVisible": true,
+      "inputEmpty": true,
+      "inputReady": true,
+      "buttonText": "Activate license",
+      "buttonDisabled": true,
+      "nativeLicenseBridge": true,
+      "purchaseInstructions": true
+    }
+  },
+  "windowsPackage": {
+    "packageDir": "D:\\a\\the-novelist\\the-novelist\\release\\win-unpacked",
+    "electronVersion": "42.11.16",
+    "electronAbi": 146,
+    "nativeDependencies": {
+      "better-sqlite3": "12.11.1",
+      "@napi-rs/canvas-win32-x64-msvc": "0.1.80"
+    },
+    "nativeAddons": [
+      {
+        "path": "node_modules/@napi-rs/canvas-win32-x64-msvc/skia.win32-x64-msvc.node",
+        "sha256": "30646342fc284109aa9542155287d37147c97132d5168cf621f851a9c69e0c99",
+        "machine": "x64"
+      },
+      {
+        "path": "node_modules/better-sqlite3/build/Release/better_sqlite3.node",
+        "sha256": "24e2e3ca5a829572239718fbca35b873ba4975655d29c56a93f1880e3775d9b8",
+        "machine": "x64"
+      }
+    ],
+    "checkedSourceFiles": 73,
+    "checkedResourceFiles": 162,
+    "checkedPeFiles": 12,
+    "x86SupportExecutables": [
+      "resources/elevate.exe"
+    ],
+    "mode": "nsis",
+    "createdAt": "2026-12-07T17:18:13.322Z",
+    "installer": {
+      "path": "D:\\a\\the-novelist\\the-novelist\\release\\The Novelist-Setup-2.2.0.exe",
+      "sizeBytes": 171309555,
+      "bootstrapMachine": "x86",
+      "sha256": "1a4cdc924201f54532b23aace11ba83c388370c69c367d851d3c474016d85a2d"
+    }
+  },
+  "assets": {
+    "installer": {
+      "name": "The-Novelist-Setup-2.2.0.exe",
+      "size": 171309555,
+      "sha256": "1a4cdc924201f54532b23aace11ba83c388370c69c367d851d3c474016d85a2d"
+    },
+    "blockmap": {
+      "name": "The-Novelist-Setup-2.2.0.exe.blockmap",
+      "sha256": "797929a5d55d40d6ad773c21fd2f46ed15e5b582149fa0dd052464927085a673"
+    }
+  }
+}
